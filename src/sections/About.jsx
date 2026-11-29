@@ -1,7 +1,7 @@
 import { useRef } from 'react'
 import { motion, useScroll, useTransform } from 'framer-motion'
 
-const ABOUT_IMG = '/assets/about-moodboard.jpg'
+const ABOUT_IMG = './assets/about-moodboard.jpg'
 
 const fade = {
   hidden: { opacity: 0, y: 44 },

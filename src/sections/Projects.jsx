@@ -13,7 +13,7 @@ const projects = [
     location: 'Akola, Maharashtra',
     type: 'Residential',
     year: '2024',
-    img: '/assets/project-commercial-residential.png',
+    img: './assets/project-commercial-residential.png',
   },
   {
     id: 2,
@@ -21,7 +21,7 @@ const projects = [
     location: 'Akola, Maharashtra',
     type: 'Commercial',
     year: '2023',
-    img: '/assets/project-luxury-villa.png',
+    img: './assets/project-luxury-villa.png',
   },
   {
     id: 3,
@@ -29,7 +29,7 @@ const projects = [
     location: 'Amravati, Maharashtra',
     type: 'Residential',
     year: '2023',
-    img: '/assets/project-commercial-complex.png',
+    img: './assets/project-commercial-complex.png',
   },
   {
     id: 4,
@@ -37,7 +37,7 @@ const projects = [
     location: 'Nagpur, Maharashtra',
     type: 'Commercial',
     year: '2022',
-    img: '/assets/project-luxury-bungalow.png',
+    img: './assets/project-luxury-bungalow.png',
   },
   {
     id: 5,
@@ -45,7 +45,7 @@ const projects = [
     location: 'Akola, Maharashtra',
     type: 'Interiors',
     year: '2022',
-    img: '/assets/project-brand-saloon-interior.png',
+    img: './assets/project-brand-saloon-interior.png',
   },
   {
     id: 6,
@@ -53,7 +53,7 @@ const projects = [
     location: 'Akola, Maharashtra',
     type: 'Interiors',
     year: '2024',
-    img: '/assets/project-luxury-interior-renovation.png',
+    img: './assets/project-luxury-interior-renovation.png',
   },
 ]
 
