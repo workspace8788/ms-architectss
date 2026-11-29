@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 import { ArrowDownRight } from 'lucide-react'
 
 // Premium dark architecture image — modern villa at dusk by the water
-const HERO_IMG = '/assets/hero-villa-dusk.png'
+const HERO_IMG = './assets/hero-villa-dusk.png'
 
 const line = {
   hidden: { y: '105%', opacity: 0 },
