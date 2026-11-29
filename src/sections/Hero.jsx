@@ -1,8 +1,8 @@
 import { motion } from 'framer-motion'
 import { ArrowDownRight } from 'lucide-react'
 
-// Premium dark architecture image — modern luxury residence
-const HERO_IMG = 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=2000&q=85&auto=format&fit=crop'
+// Premium dark architecture image — modern villa at dusk by the water
+const HERO_IMG = '/assets/hero-villa-dusk.png'
 
 const line = {
   hidden: { y: '105%', opacity: 0 },
@@ -52,7 +52,7 @@ export default function Hero() {
 
         {/* Headlines — each line clips from bottom */}
         <h1 className="font-display font-light leading-[1.0] tracking-[-0.02em] mb-12">
-          {['The Signature', 'of', 'Luxury.'].map((txt, i) => (
+          {['Architecture', 'that inspires.', 'Spaces that live.'].map((txt, i) => (
             <div key={i} className="overflow-hidden">
               <motion.span
                 custom={i}

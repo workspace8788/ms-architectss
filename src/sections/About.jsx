@@ -1,7 +1,7 @@
 import { useRef } from 'react'
 import { motion, useScroll, useTransform } from 'framer-motion'
 
-const ABOUT_IMG = 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1200&q=80&auto=format&fit=crop'
+const ABOUT_IMG = '/assets/about-moodboard.jpg'
 
 const fade = {
   hidden: { opacity: 0, y: 44 },
@@ -32,7 +32,7 @@ export default function About() {
               <motion.img
                 style={{ y: imgY }}
                 src={ABOUT_IMG}
-                alt="MS Architects Studio"
+                alt="MS Architects — Luxury Architecture Moodboard"
                 className="w-full h-[115%] object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#090909]/30 to-transparent" />
