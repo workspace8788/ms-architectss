@@ -38,21 +38,6 @@ export default function About() {
               <div className="absolute inset-0 bg-gradient-to-t from-[#090909]/30 to-transparent" />
             </div>
 
-            {/* Brand card floating over bottom-right */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0.9, y: 20 }}
-              whileInView={{ opacity: 1, scale: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.4, duration: 0.8 }}
-              className="absolute -bottom-12 -right-8 md:-right-14 w-64 md:w-80 shadow-[0_32px_80px_rgba(0,0,0,0.7)] z-10"
-            >
-              <img
-                src="./assets/brand-card.jpg"
-                alt="MS Architects — The Signature of Luxury"
-                className="w-full h-auto rounded-sm"
-              />
-            </motion.div>
-
             {/* Corner ornaments */}
             <div className="absolute top-4 left-4 w-14 h-14 border-t border-l border-[#B89B72]/40" />
           </motion.div>
